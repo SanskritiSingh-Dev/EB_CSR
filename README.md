@@ -48,7 +48,7 @@ CSR/
 │   ├── routes/                   # auth, dashboard, college, course, exam, question,
 │   │                             #   studentAuth, studentExam
 │   ├── middleware/               # adminAuth, studentAuth
-│   └── scripts/seedDemoData.js   # Seeds 44 master colleges + demo data
+│   └── scripts/                  # seedDemoData.js (41 colleges), clearTests.js, resetData.js
 ├── frontend/
 │   └── src/
 │       ├── App.jsx               # Route/screen coordinator + ErrorBoundary
@@ -94,7 +94,7 @@ ADMIN_PASSWORD=adminpassword
 ```
 
 - The **Admin Portal** is reached at the URL **`/<ADMIN_URL_KEY>/admin`** (e.g. `/benki/admin`). The URL key always reflects `ADMIN_URL_KEY` in `.env` — change the key, restart the backend, and visit `/<newkey>/admin`; the frontend auto-detects the new key from the URL and any stale session is redirected automatically.
-- Seed the demo data (44 master colleges + sample exams/courses):
+- Seed the demo data (41 master colleges + sample courses):
 
 ```bash
 npm run seed
@@ -197,7 +197,9 @@ Colleges and Registration screens.
 ## Recent Changes (this session)
 
 - Overview & Colleges: added **State** column + **State filter**; state shown as KA/AP/MH codes.
-- Register: **full-width responsive 2-column layout**, **pinned logo header**, **async college-name
+- Register & Login: **College Name Autocomplete** added to both Registration and Login pages for guaranteed accuracy.
+- Database: Removed legacy `Student.js` model (consolidated to `StudentPortal`).
+- Seeding: `seedDemoData.js` seeds exactly 41 Karnataka colleges with verified KCET codes.
   autocomplete** with District/State, and a scrollable content area.
 - Rules page: removed the obsolete per-question timer rule; added a **red anti-cheat warning banner**.
 - Login: added the "exam timer starts on login" urgency note.

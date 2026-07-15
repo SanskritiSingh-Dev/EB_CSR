@@ -8,8 +8,8 @@
 
 ## 📋 Latest Updates (July 8, 2026)
 
-- ✅ **Admin Dashboard Refactored:** Live database queries for all metrics. Seeded with exact 44 master colleges (K001-K044).
-- ✅ **Student Portal 3-Step Workflow:** Login (with college dropdown) → Register (no exam code) → Rules (personalized welcome with "Student Login" heading)
+- ✅ **Admin Dashboard Refactored:** Live database queries for all metrics. Seeded with exactly 41 verified Karnataka colleges with KCET codes.
+- ✅ **Student Portal 3-Step Workflow:** Login (with Autocomplete College Dropdown) → Register (with Autocomplete College Dropdown) → Rules (personalized welcome)
 - ✅ **Exam Scheduling Fixed:** College-only mapping. Each college has multiple exams with unique 7-character codes per timeslot.
 - ✅ **College-Based Exam Codes:** Exam codes mapped ONLY to college + date + timeslot (NOT course-specific)
 - ✅ **Exam Duration Updated:** Changed from 80 minutes to **60 minutes** for 80 questions (rules page, exam timer, fallback)
@@ -19,6 +19,7 @@
 - ✅ **Chart Visualization Replaced:** Removed bar chart, added:
   - **Donut Chart** - Shows exam participation percentage (Attempted vs Not Attempted)
   - **Score Histogram** - 4-bin distribution showing score ranges (0-20, 21-40, 41-60, 61-80) with color gradient
+- ✅ **Database Cleanup:** Removed legacy `Student` model and redundant seed scripts. `StudentPortal` is the single source of truth.
 
 ---
 
